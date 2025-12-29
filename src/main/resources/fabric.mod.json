@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "tutorial-mod",
+	"version": "${version}",
+	"name": "Tutorial Mod",
+	"description": "This is Tutorial Mod",
+	"authors": [
+		"Neurlumen"
+	],
+	"contact": {
+		"homepage": "https://Neurlumen.net/",
+		"sources": "https://github.com/Fabric-Tutorial-1.21.X"
+	},
+	"license": "MIT",
+	"icon": "assets/tutorial-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.neurlumen.tutorialmod.TutorialMod"
+		],
+		"fabric-datagen": [
+			"net.neurlumen.tutorialmod.TutorialModDataGenerator"
+		],
+		"client": [
+			"net.neurlumen.tutorialmod.TutorialModClient"
+		]
+	},
+	"mixins": [
+		"tutorial-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
